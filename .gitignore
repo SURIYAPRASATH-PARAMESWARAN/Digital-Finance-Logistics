@@ -1,0 +1,22 @@
+# ===== DATA (NEVER COMMIT) =====
+data/raw/
+data/processed/
+*.zip
+*.parquet
+*.csv
+
+# ===== MODEL ARTIFACTS =====
+models_saved/
+*.joblib
+*.pkl
+
+# ===== PYTHON JUNK =====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ===== ENV / IDE =====
+.venv/
+.env
+.vscode/
+.DS_Store
